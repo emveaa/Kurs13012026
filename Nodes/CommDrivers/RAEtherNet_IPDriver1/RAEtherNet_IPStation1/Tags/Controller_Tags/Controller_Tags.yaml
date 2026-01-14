@@ -2,12 +2,14 @@ Name: Controller Tags
 Type: FolderType
 Children:
 - Name: Motors
+  Id: g=016495f3e3d421660fca5be4a69d221d
   Type: Motor
   DataType: Motor
   ValueRank: OneDimension
   ArrayDimensions: [20]
   Children:
   - Name: 3
+    Id: g=3c87ac1422f1ce7b91141e6d116e4ead
     Type: Motor
     DataType: Motor
     Children:
@@ -52,6 +54,7 @@ Children:
         DataType: String
         Value: "Motors[3].Status"
   - Name: 4
+    Id: g=cd05d239a2d16ed897c7b15d7a7a8766
     Type: Motor
     DataType: Motor
     Children:
@@ -96,6 +99,7 @@ Children:
         DataType: String
         Value: "Motors[4].Status"
   - Name: 5
+    Id: g=e5fb4a5eaeacbf363e096765afae2f7e
     Type: Motor
     DataType: Motor
     Children:
