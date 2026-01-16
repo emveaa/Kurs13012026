@@ -6,6 +6,7 @@ using FTOptix.DataLogger;
 using FTOptix.Alarm;
 using FTOptix.EventLogger;
 using FTOptix.Report;
+using FTOptix.Recipe;
 #endregion
 
 public class VariablesSimulator : BaseNetLogic

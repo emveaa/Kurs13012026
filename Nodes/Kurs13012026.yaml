@@ -9,7 +9,7 @@ Children:
     DataType: LocaleId
     ValueRank: OneDimension
     ArrayDimensions: [0]
-    Value: ["en-US","nb-NO","de-DE","en-US"]
+    Value: ["en-US","nb-NO","de-DE"]
   - Name: LocaleFallbackList
     Type: BaseDataVariableType
     DataType: LocaleId
@@ -71,3 +71,10 @@ Children:
 - File: System/System.yaml
 - File: Translations/Translations.yaml
 - File: Retentivity/Retentivity.yaml
+- Name: RecipeSchema1
+  Type: Alias
+  DataType: NodeId
+  Children:
+  - Name: Kind
+    Type: PropertyType
+    DataType: NodeId

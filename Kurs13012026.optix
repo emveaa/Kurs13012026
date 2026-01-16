@@ -129,15 +129,23 @@ Project:
    Uri: 'urn:FTOptix:Report:Net'
    Module: FTOptix.Report.Net
    Version: 2.5
+  33:
+   Uri: 'urn:FTOptix:Recipe'
+   Module: FTOptix.Recipe
+   Version: 1.0
+  34:
+   Uri: 'urn:FTOptix:Recipe:Net'
+   Module: FTOptix.Recipe.Net
+   Version: 1.0
  Statistics:
-  TotalNodeCount: 2829
-  Objects: 623
+  TotalNodeCount: 2833
+  Objects: 625
   ObjectTypes: 25
-  Variables: 2175
+  Variables: 2177
   VariableTypes: 1
   DataTypes: 1
   Methods: 4
-  References: 88
+  References: 100
   ReferenceTypes: 0
   Files: 34
  Nodes:
