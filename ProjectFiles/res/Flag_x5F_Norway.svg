@@ -1,0 +1,10 @@
+<svg version="1.2" baseProfile="tiny" id="EdgeSVG_UIVCd" x="0px" y="0px" width="101.44px" height="58.583px" viewBox="0 0 101.44 58.583" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg">
+  <linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="0" y1="29.2915" x2="101.4399" y2="29.2915">
+    <stop offset="0" style="stop-color:#000000;stop-opacity:0.5"/>
+    <stop offset="1" style="stop-color:#000000;stop-opacity:0.5"/>
+  </linearGradient>
+  <path fill="url(#SVGID_1_)" d="M2.72,58.583c-1.5,0-2.72-1.22-2.72-2.72V2.72C0,1.22,1.22,0,2.72,0h96c1.5,0,2.72,1.22,2.72,2.72&#xD;&#xA;&#x9;v53.143c0,1.5-1.22,2.72-2.72,2.72H2.72z"/>
+  <path fill="#EE3E33" d="M98.72,0.72h-96c-1.1,0-2,0.9-2,2v53.143c0,1.1,0.9,2,2,2h96c1.1,0,2-0.9,2-2V2.72&#xD;&#xA;&#x9;C100.72,1.62,99.82,0.72,98.72,0.72z"/>
+  <polygon fill="#FFFFFF" points="43.12,20.198 43.12,0.72 24.937,0.72 24.937,20.198 0.72,20.198 0.72,38.382 24.937,38.382 &#xD;&#xA;&#x9;24.937,57.863 43.12,57.863 43.12,38.382 100.72,38.382 100.72,20.198 "/>
+  <polygon fill="#003876" points="38.574,24.744 38.574,0.72 29.482,0.72 29.482,24.744 0.72,24.744 0.72,33.836 29.482,33.836 &#xD;&#xA;&#x9;29.482,57.863 38.574,57.863 38.574,33.836 100.72,33.836 100.72,24.744 "/>
+</svg>

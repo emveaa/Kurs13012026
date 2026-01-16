@@ -1,2 +1,86 @@
 Name: Converters
 Type: ConvertersCategoryFolder
+Children:
+- Name: Spraak
+  Id: g=03446eacb1f55451a0a86f16fb224984
+  Supertype: ValueMapConverter
+  ReferenceType: HasComponent
+  Children:
+  - Name: Source
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ReferenceType: HasSource
+  - Name: ns=2;Pairs
+    Type: BaseObjectType
+    ModellingRule: None
+    Children:
+    - Name: Pair
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Type: BaseDataVariableType
+        DataType: LocaleId
+        ModellingRule: None
+        Value: "en-US"
+      - Name: Value
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        ModellingRule: None
+        Value: "ns=7;%PROJECTDIR%/res/Flag_x5F_United_x5F_States.svg"
+    - Name: Pair1
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Type: BaseDataVariableType
+        DataType: LocaleId
+        ModellingRule: None
+        Value: "nb-NO"
+      - Name: Value
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        ModellingRule: None
+        Value: "ns=7;%PROJECTDIR%/res/Flag_x5F_Norway.svg"
+    - Name: Pair2
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Type: BaseDataVariableType
+        DataType: LocaleId
+        ModellingRule: None
+        Value: "it-IT"
+      - Name: Value
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        ModellingRule: None
+        Value: "ns=7;%PROJECTDIR%/res/Flag_x5F_Italy.svg"
+    - Name: Pair3
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Type: BaseDataVariableType
+        DataType: LocaleId
+        ModellingRule: None
+        Value: "da-DK"
+      - Name: Value
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        ModellingRule: None
+        Value: "ns=7;%PROJECTDIR%/res/Flag_x5F_Denmark.svg"
+    - Name: Pair4
+      Type: ValueMapPair
+      ModellingRule: None
+      Children:
+      - Name: Key
+        Type: BaseDataVariableType
+        DataType: LocaleId
+        ModellingRule: None
+        Value: "sv-SE"
+      - Name: Value
+        Type: BaseDataVariableType
+        DataType: ResourceUri
+        ModellingRule: None
+        Value: "ns=7;%PROJECTDIR%/res/Flag_x5F_Sweden.svg"

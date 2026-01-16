@@ -1,0 +1,15 @@
+Name: Datalogging
+Type: FolderType
+Children:
+- Name: Gold
+  Id: g=13fb8b139d3ebf29e5c9f9cca38fa863
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Steel
+  Id: g=84cfbd1aa2bbdd739b86e4f21a819325
+  Type: BaseDataVariableType
+  DataType: Int32
+- Name: Oil
+  Id: g=d2f0debf33542c7ceb4b7ac7bca7be81
+  Type: BaseDataVariableType
+  DataType: Int32

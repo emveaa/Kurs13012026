@@ -7,6 +7,13 @@ using FTOptix.HMIProject;
 using FTOptix.NetLogic;
 using System.Linq;
 using UAManagedCore;
+using FTOptix.SQLiteStore;
+using FTOptix.Store;
+using FTOptix.Recipe;
+using FTOptix.DataLogger;
+using FTOptix.Alarm;
+using FTOptix.EventLogger;
+using FTOptix.Report;
 
 #endregion
 

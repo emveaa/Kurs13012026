@@ -1,3 +1,201 @@
 Name: Alarms
 Id: g=3293e7cd8de0bb06cc725e017a984470
 Type: AlarmsCategoryFolder
+Children:
+- Name: Alarm
+  Id: g=1e953cb1d38f28e8f963aad97319df77
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=b2f244f893b22b97552dff192507752e
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=9ae8e284f51f9def8e1d2a1ee2ce35bc
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: LastEvent
+    Id: g=b8b409db618f699cec21d4b79e2a7dc1
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=27;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=e7dbe093657a4570c0a5e84a536a4c19
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"Stranger danger! Be aware!"}
+  - Name: LatchingEnabled
+    Id: g=86a8bc7dd921b8c52a163d83df05e05e
+    Type: BaseDataVariableType
+    DataType: Boolean
+  - Name: AutoConfirm
+    Id: g=f0c442808831ff02f6adf62d182f0bd7
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: Severity
+    Id: g=2699b06a665aae1082bb8ee5c89610f2
+    Type: BaseDataVariableType
+    DataType: UInt16
+    Value: 1
+  - Name: Active
+    Id: g=cb49a74d20914c846fb7d992bdc0c313
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read
+- Name: Warning
+  Id: g=cf2423fefa93ed5b1e27aa94c515160f
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=1fe9b2f371d7621b2a8a554e049755a4
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=8a5ef70debb0ad405d7022b0aead1bfe
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: LastEvent
+    Id: g=e2a76548bdc98ad5606a6d503a413d88
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=27;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=154
+    Direction: Forward
+  - Name: Message
+    Id: g=a7981b1491cdfc143fda16a8a8e62c4f
+    Type: BaseDataVariableType
+    DataType: LocalizedText
+    Value: {"LocaleId":"en-US","Text":"Leave me alone!"}
+  - Name: Enabled
+    Id: g=55cfbe0dca1166de4a9cda795dbb4132
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+  - Name: Active
+    Id: g=1a2332646f3f97507bc1c84d764bcfbf
+    Type: BaseDataVariableType
+    DataType: Boolean
+    AccessLevel: Read
+  - Name: AutoConfirm
+    Id: g=72e7bd15aaae27c9cf58cfc0c7658c7a
+    Type: BaseDataVariableType
+    DataType: Boolean
+    Value: true
+- Name: YF
+  Id: g=fe9ce81f48886cdcc64d6103d7e76a9a
+  Type: OffNormalAlarmController
+  Children:
+  - Name: NormalStateValue
+    Id: g=2a72ac665a0c3cc491dd04eef26c2077
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: InputValue
+    Id: g=9b075aa1d4eafc329985bdf72ec7832a
+    Type: BaseDataVariableType
+    DataType: Double
+  - Name: LastEvent
+    Id: g=c2a92cce2f3a580378a713a9874846a5
+    Type: BaseDataVariableType
+    DataType: BaseDataType
+    ValueRank: OneDimension
+    ArrayDimensions: [0]
+  - Class: Reference
+    Target: ns=27;i=81
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=82
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=83
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=130
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=135
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=132
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=146
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=148
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=150
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=152
+    Direction: Forward
+  - Class: Reference
+    Target: ns=27;i=154
+    Direction: Forward

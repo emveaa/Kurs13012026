@@ -1,0 +1,18 @@
+Name: Templates
+Type: FolderType
+Children:
+- Name: TemplateScreen
+  Id: g=40954b0947db59b711692c8993421cbe
+  Supertype: Screen
+  ReferenceType: HasComponent
+  Children:
+  - Name: Height
+    Type: BaseVariableType
+    DataType: Size
+    ModellingRule: Optional
+    Value: 600.0
+  - Name: BackgroundColor
+    Type: BaseDataVariableType
+    DataType: Color
+    ModellingRule: Optional
+    Value: "#e4e4e4"
